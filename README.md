@@ -1,4 +1,4 @@
-# slug.php
+# Unislug
 
 Fast, Unicode-aware slug generator for PHP.
 
@@ -38,4 +38,3 @@ echo slug("Hello мир 世界 𐌇𐌇"); // hello-мир-世界-𐌇𐌇
 ## License
 
 This project is licensed under the MIT License.
-
