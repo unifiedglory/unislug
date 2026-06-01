@@ -13,8 +13,7 @@ function slug(string $text): ?string
     $text = mb_strtolower($text);
 
     // Replace spaces and underscores with hyphens
-    $text = str_replace(" ", "-", $text);
-    $text = str_replace("_", "-", $text);
+    $text = str_replace([" ", "_"], "-", $text);
 
     // Remove everything except for letters, digits and hyphens
     $text = preg_replace("/[^\p{L}\p{N}-]+/u", "", $text);
